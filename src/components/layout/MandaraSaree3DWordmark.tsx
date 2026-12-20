@@ -48,11 +48,11 @@ export const MandaraSaree3DWordmark: React.FC = () => {
           transition: tilt.active
             ? 'transform 0.16s ease-out'
             : 'transform 0.75s cubic-bezier(0.22, 1, 0.36, 1)',
-          // Soft edge feathering so the velvet background dissolves seamlessly into the Footer
+          // Seamless feather mask across all 4 edges so zero rectangular edge shows on Footer
           WebkitMaskImage:
-            'radial-gradient(ellipse 96% 88% at 50% 50%, #000 70%, transparent 100%)',
+            'radial-gradient(ellipse 92% 76% at 50% 50%, #000 54%, transparent 98%)',
           maskImage:
-            'radial-gradient(ellipse 96% 88% at 50% 50%, #000 70%, transparent 100%)',
+            'radial-gradient(ellipse 92% 76% at 50% 50%, #000 54%, transparent 98%)',
         }}
       >
         <div className="relative aspect-[16/5.6] w-full overflow-hidden">

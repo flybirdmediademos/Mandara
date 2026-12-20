@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
   return (
     <footer
       aria-label="Chapter 09 — The Final Curtain"
-      className="relative overflow-hidden bg-[#2E0916]/96 text-[#FAF5EB]"
+      className="relative overflow-hidden bg-[#2E0916]/98 text-[#FAF5EB]"
     >
       {/* Subtle rotating ornamental mandala backdrop */}
       <MandalaOrnament className="animate-slow-spin pointer-events-none absolute -right-40 -top-36 h-[540px] w-[540px] text-[#BFA16A]/10" />

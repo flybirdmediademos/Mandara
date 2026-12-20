@@ -193,24 +193,54 @@ export const HomePage: React.FC = () => {
           >
             <div
               key={stop.id}
-              className="pointer-events-auto w-full max-w-md transition-opacity duration-300 ease-out"
+              className={`pointer-events-auto w-full transition-opacity duration-300 ease-out ${
+                stop.badge ? 'max-w-2xl' : 'max-w-md'
+              }`}
               style={{
                 textShadow: '0 4px 24px rgba(0, 0, 0, 0.82)',
                 opacity: labelOpacity,
                 transform: `translate3d(0, ${(1 - labelOpacity) * 14}px, 0)`,
               }}
             >
-              {/* Royal Finale "LAUNCHING SOON" Tag after Manasa & Ramya */}
+              {/* Oversized Swaying Royal "LAUNCHING SOON" Boutique Hang-Tag */}
               {stop.badge && (
                 <div
-                  className={`mb-4 flex ${
+                  className={`mb-5 flex ${
                     stop.align === 'center' ? 'justify-center' : 'justify-start'
                   }`}
                 >
-                  <span className="inline-flex items-center gap-2.5 rounded-full border border-[#BFA16A] bg-[#240711]/90 px-5 py-2 font-sans-ui text-[11px] font-medium uppercase tracking-[0.34em] text-[#E5D5B8] shadow-[0_10px_35px_rgba(0,0,0,0.55)] backdrop-blur-sm">
-                    <span className="h-2 w-2 animate-pulse rounded-full bg-[#BFA16A]" />
-                    {stop.badge}
-                  </span>
+                  <div className="animate-tag-swing flex flex-col items-center">
+                    {/* Thin hanging golden silk string */}
+                    <span
+                      aria-hidden="true"
+                      className="block h-8 w-[2px] bg-gradient-to-b from-transparent via-[#BFA16A] to-[#E5D5B8] sm:h-11"
+                    />
+                    {/* Brass eyelet ring */}
+                    <span
+                      aria-hidden="true"
+                      className="z-10 -mb-2.5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-[#E5D5B8] bg-[#390D1C] shadow-md"
+                    >
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#BFA16A]" />
+                    </span>
+                    {/* Grand hanging royal tag plaque */}
+                    <div className="relative overflow-hidden border-2 border-[#BFA16A] bg-[#2C0714]/96 px-7 py-4 shadow-[0_24px_65px_rgba(0,0,0,0.65)] backdrop-blur-sm sm:px-12 sm:py-5">
+                      {/* Inner delicate gold frame line */}
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-1.5 border border-[#E5D5B8]/40"
+                      />
+                      <div className="relative flex flex-col items-center gap-1">
+                        <span className="inline-flex items-center gap-2 font-sans-ui text-[9px] uppercase tracking-[0.4em] text-[#BFA16A] sm:text-[10px]">
+                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#E5D5B8]" />
+                          Mandara Online
+                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#E5D5B8]" />
+                        </span>
+                        <span className="font-editorial zari-shimmer-text whitespace-nowrap text-2xl font-medium uppercase tracking-[0.18em] sm:text-4xl lg:text-5xl">
+                          {stop.badge}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               )}
 

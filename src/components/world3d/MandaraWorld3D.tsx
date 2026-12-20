@@ -905,8 +905,9 @@ export const MandaraWorld3D: React.FC<MandaraWorld3DProps> = ({ progressRef }) =
         sanctHalo.rotation.z = t * 0.08
         sanctHaloOuter.scale.setScalar(Math.max(0.001, smooth(0.77, 0.9, p)))
         sanctHaloOuter.rotation.z = -t * 0.06
-        sealGroup.scale.setScalar(Math.max(0.001, smooth(0.8, 0.93, p) * lerp(1, 1.35, 1 - finaleExit)))
-        sealGroup.position.y = lerp(6.6, 4.1, 1 - finaleExit) + Math.sin(t * 0.8) * 0.08
+        // Gently tuck logo seal out of the way in Finale so the big swinging LAUNCHING SOON tag reads cleanly!
+        sealGroup.scale.setScalar(Math.max(0.001, smooth(0.8, 0.9, p) * finaleExit))
+        sealGroup.position.y = 6.6 + Math.sin(t * 0.8) * 0.08
       }
 
       motes.rotation.y = Math.sin(t * 0.04) * 0.05

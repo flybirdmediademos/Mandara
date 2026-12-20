@@ -311,6 +311,18 @@ body {
   -webkit-text-stroke: 1px rgba(57, 13, 28, 0.24);
 }
 
+/* Gentle Pendulum Swing for Finale "LAUNCHING SOON" Hanging Tag */
+@keyframes mandara-tag-swing {
+  0% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+  100% { transform: rotate(-6deg); }
+}
+.animate-tag-swing {
+  transform-origin: top center;
+  animation: mandara-tag-swing 3.6s ease-in-out infinite;
+  will-change: transform;
+}
+
 /* Reduced Motion Respect */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -325,7 +337,8 @@ body {
   .animate-marquee-reverse,
   .animate-slow-spin,
   .animate-ken-burns,
-  .zari-shimmer-text {
+  .zari-shimmer-text,
+  .animate-tag-swing {
     animation: none !important;
   }
 }

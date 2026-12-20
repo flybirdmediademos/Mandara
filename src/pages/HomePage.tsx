@@ -223,19 +223,19 @@ export const HomePage: React.FC = () => {
                       <span className="h-1.5 w-1.5 rounded-full bg-[#BFA16A]" />
                     </span>
                     {/* Grand hanging royal tag plaque */}
-                    <div className="relative overflow-hidden border-2 border-[#BFA16A] bg-[#2C0714]/96 px-7 py-4 shadow-[0_24px_65px_rgba(0,0,0,0.65)] backdrop-blur-sm sm:px-12 sm:py-5">
+                    <div className="relative overflow-hidden border-2 border-[#E5C682] bg-[#300816]/98 px-7 py-4 shadow-[0_26px_70px_rgba(0,0,0,0.72),0_0_40px_rgba(191,161,106,0.22)] backdrop-blur-sm sm:px-12 sm:py-5">
                       {/* Inner delicate gold frame line */}
                       <span
                         aria-hidden="true"
-                        className="pointer-events-none absolute inset-1.5 border border-[#E5D5B8]/40"
+                        className="pointer-events-none absolute inset-1.5 border border-[#F0D9A3]/55"
                       />
-                      <div className="relative flex flex-col items-center gap-1">
-                        <span className="inline-flex items-center gap-2 font-sans-ui text-[9px] uppercase tracking-[0.4em] text-[#BFA16A] sm:text-[10px]">
-                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#E5D5B8]" />
+                      <div className="relative flex flex-col items-center gap-1.5">
+                        <span className="inline-flex items-center gap-2 font-sans-ui text-[9px] font-medium uppercase tracking-[0.42em] text-[#F0D9A3] sm:text-[10px]">
+                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#FFF5DA]" />
                           Mandara Online
-                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#E5D5B8]" />
+                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#FFF5DA]" />
                         </span>
-                        <span className="font-editorial zari-shimmer-text whitespace-nowrap text-2xl font-medium uppercase tracking-[0.18em] sm:text-4xl lg:text-5xl">
+                        <span className="font-editorial zari-shimmer-text whitespace-nowrap text-2xl font-semibold uppercase tracking-[0.2em] sm:text-4xl lg:text-5xl">
                           {stop.badge}
                         </span>
                       </div>

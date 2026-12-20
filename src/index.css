@@ -153,18 +153,27 @@ body {
   animation-play-state: paused;
 }
 
-/* Subtle Antique Gold Zari Shimmer */
+/* High-Luminance Royal Gold Zari Shimmer (Crisp readability on dark burgundy!) */
 @keyframes zari-shimmer {
   0% { background-position: -200% 0; }
   100% { background-position: 200% 0; }
 }
 .zari-shimmer-text {
-  background: linear-gradient(90deg, #bfa16a 0%, #ede0c6 30%, #bfa16a 55%, #967742 78%, #bfa16a 100%);
+  background: linear-gradient(
+    90deg,
+    #e6c989 0%,
+    #fff7e2 28%,
+    #f2d89b 52%,
+    #d4b06a 74%,
+    #fff2cc 90%,
+    #e6c989 100%
+  );
   background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: zari-shimmer 8s linear infinite;
+  filter: drop-shadow(0 4px 18px rgba(230, 201, 137, 0.32));
+  animation: zari-shimmer 5.5s linear infinite;
 }
 
 /* Subtle Light Sweep */

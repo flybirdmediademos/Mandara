@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
   return (
     <footer
       aria-label="Chapter 09 — The Final Curtain"
-      className="relative overflow-hidden bg-[#390D1C]/86 text-[#FAF5EB]"
+      className="relative overflow-hidden bg-[#2E0916]/96 text-[#FAF5EB]"
     >
       {/* Subtle rotating ornamental mandala backdrop */}
       <MandalaOrnament className="animate-slow-spin pointer-events-none absolute -right-40 -top-36 h-[540px] w-[540px] text-[#BFA16A]/10" />
@@ -229,10 +229,10 @@ export const Footer: React.FC = () => {
               transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
               className="mb-5 h-16 w-16 rounded-full border border-[#BFA16A]/65 bg-[#FAF5EB] p-1.5 object-contain shadow-xl sm:h-20 sm:w-20"
             />
-            <p className="font-editorial zari-shimmer-text select-none text-[clamp(3.4rem,13.5vw,12rem)] font-normal leading-[0.88] tracking-[0.22em]">
+            <p className="font-editorial zari-shimmer-text select-none text-[clamp(3.4rem,13.5vw,12rem)] font-medium leading-[0.88] tracking-[0.22em]">
               MANDARA
             </p>
-            <p className="font-sans-ui mt-4 text-[10px] uppercase tracking-[0.42em] text-[#BFA16A]/80">
+            <p className="font-sans-ui mt-4 text-[10px] font-medium uppercase tracking-[0.42em] text-[#F0D9A3]">
               The Timeless Silk Symphony · Est. {BRAND.established} · {BRAND.founders}
             </p>
           </motion.div>

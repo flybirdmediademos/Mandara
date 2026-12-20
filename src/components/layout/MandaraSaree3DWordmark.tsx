@@ -9,63 +9,72 @@ interface SareeLetter {
   label: string
   to: string
   pos: string
+  size: string
 }
 
+// Zoomed directly onto PURE SILK SAREE FABRIC & ZARI BORDERS (Zero faces, zero walls, zero mannequins!)
 const LETTERS: SareeLetter[] = [
   {
     char: 'M',
-    image: '/images/banners/banner-1.jpg',
-    label: 'Kanchipuram · Maroon Heirloom',
+    image: '/images/products/product-1.jpg',
+    label: 'Rukmini Kanchipuram · Crimson Silk',
     to: '/collections/kanchipuram',
-    pos: '50% 25%',
+    pos: '54% 72%',
+    size: '240%',
   },
   {
     char: 'A',
-    image: '/images/banners/banner-2.jpg',
-    label: 'Deepam · Marakatha Green',
+    image: '/images/products/product-4.jpg',
+    label: 'Marakatha Green · Gold Zari',
     to: '/collections/festival',
-    pos: '50% 22%',
+    pos: '68% 52%',
+    size: '240%',
   },
   {
     char: 'N',
-    image: '/images/uploads/rose-pink-2.jpg',
-    label: 'Rose Pink · Golden Weave',
-    to: '/products/rose-pink-golden-weave-handloom-saree',
-    pos: '50% 45%',
+    image: '/images/products/product-5.jpg',
+    label: 'Manjal Mustard · Handloom Silk',
+    to: '/collections/handloom',
+    pos: '56% 52%',
+    size: '220%',
   },
   {
     char: 'D',
-    image: '/images/banners/banner-3.jpg',
-    label: 'Bridal · Muhurtham Crimson',
-    to: '/collections/bridal',
-    pos: '50% 28%',
+    image: '/images/products/product-10.png',
+    label: 'Mahalakshmi Korvai · Brocade Zari',
+    to: '/collections/kanchipuram',
+    pos: '56% 58%',
+    size: '270%',
   },
   {
     char: 'A',
-    image: '/images/uploads/turquoise-2.jpg',
-    label: 'Turquoise & Olive Handloom',
-    to: '/products/turquoise-blue-olive-handloom-elegance-saree',
-    pos: '50% 45%',
+    image: '/images/products/product-2.jpg',
+    label: 'Neelambari Silk · Royal Blue',
+    to: '/products/neelambari-silk',
+    pos: '48% 66%',
+    size: '230%',
   },
   {
     char: 'R',
-    image: '/images/uploads/indigo-2.jpg',
-    label: 'Royal Indigo Kalamkari',
-    to: '/products/royal-indigo-kalamkari-heritage-saree',
-    pos: '50% 45%',
+    image: '/images/products/product-6.jpg',
+    label: 'Rose Whisper · Soft Silk',
+    to: '/products/rose-whisper',
+    pos: '52% 48%',
+    size: '165%',
   },
   {
     char: 'A',
-    image: '/images/banners/banner-4.jpg',
-    label: 'Handloom · Manjal Mustard',
-    to: '/collections/handloom',
-    pos: '50% 28%',
+    image: '/images/products/product-12.png',
+    label: 'Suvarna Muhurtham · Bridal Pallu',
+    to: '/collections/bridal',
+    pos: '74% 66%',
+    size: '270%',
   },
 ]
 
-// Stacked extrusion depths giving true cast-gold 3D thickness behind each saree letter
+// Stacked extrusion depths giving true cast-gold 3D thickness behind each silk saree letter
 const EXTRUSION_LAYERS = [
-  { z: -2, color: '#d8b979' },
+  { z: -2, color: '#dfbf7c' },
   { z: -4, color: '#c49d56' },
   { z: -6, color: '#a8813e' },
   { z: -8, color: '#8a662b' },
@@ -123,7 +132,6 @@ export const MandaraSaree3DWordmark: React.FC = () => {
               <Link
                 to={item.to}
                 aria-label={`${item.char} — ${item.label}`}
-                data-cursor="VIEW"
                 onMouseEnter={() => setHoveredIdx(idx)}
                 onFocus={() => setHoveredIdx(idx)}
                 className="group relative block select-none"
@@ -133,7 +141,7 @@ export const MandaraSaree3DWordmark: React.FC = () => {
                   transition: 'transform 0.45s cubic-bezier(0.22, 1, 0.36, 1)',
                 }}
               >
-                {/* Floor ambient shadow underneath the 3D letter */}
+                {/* Soft floor shadow underneath the 3D letter */}
                 <span
                   aria-hidden="true"
                   className="pointer-events-none font-display absolute inset-0 text-[clamp(2.55rem,11.8vw,11.5rem)] font-bold leading-[0.88] text-black/45 blur-[8px]"
@@ -159,18 +167,21 @@ export const MandaraSaree3DWordmark: React.FC = () => {
                   </span>
                 ))}
 
-                {/* Front Face — Filled with REAL Authentic Mandara Silk Saree Photograph! */}
+                {/* Front Face — Pure Jewel-Toned Mandara Silk Saree & Gold Zari Fabric! */}
                 <span
                   className="relative block font-display text-[clamp(2.55rem,11.8vw,11.5rem)] font-bold leading-[0.88]"
                   style={{
                     backgroundImage: `url(${item.image})`,
-                    backgroundSize: 'cover',
+                    backgroundSize: item.size,
                     backgroundPosition: item.pos,
+                    backgroundRepeat: 'no-repeat',
                     WebkitBackgroundClip: 'text',
                     backgroundClip: 'text',
                     color: 'transparent',
-                    WebkitTextStroke: '1.4px #e5c682',
-                    filter: isHovered ? 'brightness(1.18) saturate(1.16)' : 'brightness(1.06) saturate(1.08)',
+                    WebkitTextStroke: '1.5px #e8c984',
+                    filter: isHovered
+                      ? 'brightness(1.18) saturate(1.25)'
+                      : 'brightness(1.08) saturate(1.16)',
                     transition: 'filter 0.35s ease',
                   }}
                 >
@@ -182,9 +193,9 @@ export const MandaraSaree3DWordmark: React.FC = () => {
         })}
       </div>
 
-      {/* Subtle interactive saree caption beneath the 3D wordmark */}
+      {/* Crisp caption naming the hovered silk saree */}
       <div className="mt-6 flex h-5 items-center justify-center">
-        <p className="font-sans-ui text-[10px] font-medium uppercase tracking-[0.38em] text-[#E5C682] transition-opacity duration-300">
+        <p className="font-sans-ui text-[10px] font-medium uppercase tracking-[0.38em] text-[#F0D9A3] transition-opacity duration-300">
           {hoveredIdx !== null
             ? `${LETTERS[hoveredIdx].char} · ${LETTERS[hoveredIdx].label}`
             : 'The Timeless Silk Symphony · Kanchipuram'}

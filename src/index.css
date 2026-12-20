@@ -329,6 +329,27 @@ body {
   will-change: transform;
 }
 
+/* Smooth Ambient 3D Float & Sheen Sweep for Footer mandara Artwork */
+@keyframes mandara-3d-float {
+  0% { transform: perspective(1400px) rotateX(2.5deg) rotateY(-3deg) translateY(0px); }
+  50% { transform: perspective(1400px) rotateX(-2deg) rotateY(3deg) translateY(-6px); }
+  100% { transform: perspective(1400px) rotateX(2.5deg) rotateY(-3deg) translateY(0px); }
+}
+.animate-3d-float {
+  animation: mandara-3d-float 8s ease-in-out infinite;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+@keyframes mandara-light-sweep {
+  0% { transform: translateX(-130%) skewX(-22deg); }
+  55% { transform: translateX(220%) skewX(-22deg); }
+  100% { transform: translateX(220%) skewX(-22deg); }
+}
+.animate-light-sweep {
+  animation: mandara-light-sweep 5.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  will-change: transform;
+}
+
 /* Reduced Motion Respect */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -344,7 +365,9 @@ body {
   .animate-slow-spin,
   .animate-ken-burns,
   .zari-shimmer-text,
-  .animate-tag-swing {
+  .animate-tag-swing,
+  .animate-3d-float,
+  .animate-light-sweep {
     animation: none !important;
   }
 }

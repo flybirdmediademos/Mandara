@@ -211,25 +211,16 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Final Cinematic Original Logo + Oversized Typography Reveal */}
-        <div className="mt-16 overflow-hidden pt-6">
-          <SilkDivider dark className="mb-10" />
+        {/* Final Cinematic Seamless 3D Silk Sculpture Reveal (No lotus logo sticker above!) */}
+        <div className="mt-14 overflow-hidden pt-4">
+          <SilkDivider dark className="mb-8" />
           <motion.div
-            initial={{ opacity: 0.25, y: 36 }}
+            initial={{ opacity: 0.25, y: 32 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 'some' }}
-            transition={{ duration: 1.15, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 1.0, ease: [0.22, 1, 0.36, 1] }}
             className="flex flex-col items-center text-center"
           >
-            <motion.img
-              src={BRAND.logo}
-              alt="Mandara Original Mark"
-              initial={{ scale: 0.72, opacity: 0, rotate: -14 }}
-              whileInView={{ scale: 1, opacity: 1, rotate: 0 }}
-              viewport={{ once: true, amount: 'some' }}
-              transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
-              className="mb-5 h-16 w-16 rounded-full border border-[#BFA16A]/65 bg-[#FAF5EB] p-1.5 object-contain shadow-xl sm:h-20 sm:w-20"
-            />
             <MandaraSaree3DWordmark />
           </motion.div>
         </div>

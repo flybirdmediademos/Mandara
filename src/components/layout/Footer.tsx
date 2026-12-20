@@ -229,11 +229,11 @@ export const Footer: React.FC = () => {
               transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
               className="mb-5 h-16 w-16 rounded-full border border-[#BFA16A]/65 bg-[#FAF5EB] p-1.5 object-contain shadow-xl sm:h-20 sm:w-20"
             />
-            <p className="font-editorial zari-shimmer-text select-none text-[clamp(3.4rem,13.5vw,12rem)] font-medium leading-[0.88] tracking-[0.22em]">
+            <p className="font-display select-none text-[clamp(3.6rem,13vw,11.5rem)] font-medium leading-[0.9] tracking-[0.22em] text-[#EFE0BE]">
               MANDARA
             </p>
-            <p className="font-sans-ui mt-4 text-[10px] font-medium uppercase tracking-[0.42em] text-[#F0D9A3]">
-              The Timeless Silk Symphony · Est. {BRAND.established} · {BRAND.founders}
+            <p className="font-sans-ui mt-4 text-[10px] font-medium uppercase tracking-[0.42em] text-[#D8B979]">
+              The Timeless Silk Symphony · Kanchipuram
             </p>
           </motion.div>
         </div>

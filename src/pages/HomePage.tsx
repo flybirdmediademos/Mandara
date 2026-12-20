@@ -223,7 +223,7 @@ export const HomePage: React.FC = () => {
                       <span className="h-1.5 w-1.5 rounded-full bg-[#BFA16A]" />
                     </span>
                     {/* Grand hanging royal tag plaque */}
-                    <div className="relative overflow-hidden border-2 border-[#E5C682] bg-[#300816]/98 px-7 py-4 shadow-[0_26px_70px_rgba(0,0,0,0.72),0_0_40px_rgba(191,161,106,0.22)] backdrop-blur-sm sm:px-12 sm:py-5">
+                    <div className="relative overflow-hidden border-2 border-[#D8B979] bg-[#2D0714] px-7 py-4 shadow-[0_22px_55px_rgba(0,0,0,0.65)] sm:px-12 sm:py-5">
                       {/* Inner delicate gold frame line */}
                       <span
                         aria-hidden="true"
@@ -235,7 +235,7 @@ export const HomePage: React.FC = () => {
                           Mandara Online
                           <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#FFF5DA]" />
                         </span>
-                        <span className="font-editorial zari-shimmer-text whitespace-nowrap text-2xl font-semibold uppercase tracking-[0.2em] sm:text-4xl lg:text-5xl">
+                        <span className="font-display whitespace-nowrap text-3xl font-semibold uppercase tracking-[0.22em] text-[#F6E6C2] sm:text-5xl lg:text-6xl">
                           {stop.badge}
                         </span>
                       </div>

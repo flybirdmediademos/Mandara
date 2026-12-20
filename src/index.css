@@ -1,0 +1,331 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-maroon: #390d1c;
+  --color-maroon-deep: #240711;
+  --color-heritage-maroon: #581c2d;
+  --color-antique-gold: #bfa16a;
+  --color-warm-ivory: #faf5eb;
+  --color-champagne: #e5d5b8;
+  --color-espresso: #1c1412;
+  --color-heritage-rose: #a66b70;
+  --color-ivory-soft: #f2eadd;
+
+  --font-display: "Cormorant Garamond", "Bodoni Moda", Georgia, serif;
+  --font-editorial: "Bodoni Moda", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Jost", system-ui, -apple-system, sans-serif;
+  --font-telugu: "Tiro Telugu", "Cormorant Garamond", serif;
+}
+
+:root {
+  --imperial-burgundy: #390d1c;
+  --royal-maroon: #390d1c;
+  --maroon-deep: #240711;
+  --heritage-maroon: #581c2d;
+  --antique-gold: #bfa16a;
+  --warm-ivory: #faf5eb;
+  --champagne: #e5d5b8;
+  --espresso: #1c1412;
+  --heritage-rose: #a66b70;
+  --ivory-soft: #f2eadd;
+  --border-gold: rgba(191, 161, 106, 0.36);
+  --border-gold-strong: rgba(191, 161, 106, 0.72);
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-royal: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  background-color: var(--imperial-burgundy);
+  color: var(--espresso);
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--warm-ivory);
+  color: var(--espresso);
+  overflow-x: clip;
+  min-height: 100vh;
+}
+
+@media (pointer: fine) and (hover: hover) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor [role="button"],
+  body.has-custom-cursor input,
+  body.has-custom-cursor select,
+  body.has-custom-cursor textarea {
+    cursor: none !important;
+  }
+}
+
+::selection {
+  background-color: rgba(191, 161, 106, 0.35);
+  color: var(--imperial-burgundy);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--maroon-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(191, 161, 106, 0.55);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--antique-gold);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+.font-sans-ui {
+  font-family: var(--font-sans);
+}
+.font-telugu {
+  font-family: var(--font-telugu);
+}
+
+/* Architectural Royal Arch Silhouettes */
+.arch-frame {
+  border-radius: 9999px 9999px 0 0;
+}
+.arch-door {
+  border-radius: 280px 280px 0 0;
+}
+.arch-frame-double {
+  position: relative;
+  border-radius: 9999px 9999px 0 0;
+}
+.arch-frame-double::before {
+  content: "";
+  position: absolute;
+  inset: -9px;
+  border: 1px solid rgba(191, 161, 106, 0.45);
+  border-radius: 9999px 9999px 0 0;
+  pointer-events: none;
+  transition: inset 0.65s var(--ease-silk), border-color 0.65s var(--ease-silk);
+}
+.arch-frame-double:hover::before {
+  inset: -13px;
+  border-color: rgba(191, 161, 106, 0.88);
+}
+
+/* Subtle Film Grain Overlay */
+.film-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+/* Infinite Editorial Marquee */
+@keyframes mandara-marquee {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: mandara-marquee 44s linear infinite;
+  will-change: transform;
+}
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: mandara-marquee 54s linear infinite reverse;
+  will-change: transform;
+}
+.marquee-wrap:hover .animate-marquee,
+.marquee-wrap:hover .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+/* Subtle Antique Gold Zari Shimmer */
+@keyframes zari-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.zari-shimmer-text {
+  background: linear-gradient(90deg, #bfa16a 0%, #ede0c6 30%, #bfa16a 55%, #967742 78%, #bfa16a 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: zari-shimmer 8s linear infinite;
+}
+
+/* Subtle Light Sweep */
+.zari-sweep {
+  position: relative;
+  overflow: hidden;
+}
+.zari-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 22%, rgba(229, 213, 184, 0.24) 48%, transparent 74%);
+  transform: translateX(-125%);
+  transition: transform 0.9s var(--ease-silk);
+  pointer-events: none;
+}
+.zari-sweep:hover::after {
+  transform: translateX(125%);
+}
+
+/* Golden Underline Tracing */
+.gold-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.gold-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: var(--antique-gold);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.45s var(--ease-silk);
+}
+.gold-link:hover::after,
+.gold-link.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Slow Ornamental Rotation */
+@keyframes slow-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-slow-spin {
+  animation: slow-spin 96s linear infinite;
+}
+
+/* Gentle Camera Zoom Drift */
+@keyframes ken-burns {
+  0% { transform: scale(1.01) translate3d(0, 0, 0); }
+  100% { transform: scale(1.09) translate3d(-1.2%, -0.8%, 0); }
+}
+.animate-ken-burns {
+  animation: ken-burns 20s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+/* Scroll Indicator Line */
+@keyframes scroll-line {
+  0% { transform: scaleY(0); transform-origin: top; opacity: 0.3; }
+  45% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+  55% { transform: scaleY(1); transform-origin: bottom; opacity: 1; }
+  100% { transform: scaleY(0); transform-origin: bottom; opacity: 0.3; }
+}
+.animate-scroll-line {
+  animation: scroll-line 2.4s var(--ease-silk) infinite;
+}
+
+/* Golden Border Trace Card */
+.gold-trace-card {
+  position: relative;
+}
+.gold-trace-card .trace-border {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+.gold-trace-card .trace-border::before,
+.gold-trace-card .trace-border::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  transition: width 0.55s var(--ease-silk), height 0.55s var(--ease-silk), opacity 0.3s ease;
+}
+.gold-trace-card .trace-border::before {
+  top: 0;
+  left: 0;
+  border-top: 1px solid var(--antique-gold);
+  border-left: 1px solid var(--antique-gold);
+}
+.gold-trace-card .trace-border::after {
+  bottom: 0;
+  right: 0;
+  border-bottom: 1px solid var(--antique-gold);
+  border-right: 1px solid var(--antique-gold);
+}
+.gold-trace-card:hover .trace-border::before,
+.gold-trace-card:hover .trace-border::after {
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+}
+
+/* Ornamental Divider Rule */
+.ornamental-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.ornamental-rule::before,
+.ornamental-rule::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, rgba(191, 161, 106, 0.55), transparent);
+}
+
+/* Hide scrollbars cleanly */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Outline Text Effect for Layered Foreground/Background Editorial Type */
+.editorial-outline-gold {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(191, 161, 106, 0.42);
+}
+.editorial-outline-burgundy {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(57, 13, 28, 0.24);
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .animate-slow-spin,
+  .animate-ken-burns,
+  .zari-shimmer-text {
+    animation: none !important;
+  }
+}
